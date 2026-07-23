@@ -1,0 +1,342 @@
+/* ==========================================================
+   ISRO SPACE RADIATION DASHBOARD
+   Professional Space Theme
+========================================================== */
+
+
+/* ==========================================================
+   GLOBAL
+========================================================== */
+
+.stApp{
+    background:#0B1120;
+    color:#F8FAFC !important;
+    font-family:"Segoe UI",sans-serif;
+}
+
+/* Force all text to be visible */
+
+html,
+body,
+div,
+span,
+p,
+li,
+small,
+label{
+    color:#F1F5F9 !important;
+}
+
+/* ==========================================================
+   SIDEBAR
+========================================================== */
+
+section[data-testid="stSidebar"]{
+
+    background:#121826;
+
+    border-right:1px solid #26334D;
+
+}
+
+section[data-testid="stSidebar"] *{
+
+    color:#FFFFFF !important;
+
+}
+
+
+/* ==========================================================
+   HEADINGS
+========================================================== */
+
+h1{
+
+    color:#FFFFFF !important;
+
+    font-size:32px;
+
+    font-weight:700;
+
+}
+
+h2{
+
+    color:#E2E8F0 !important;
+
+    font-weight:600;
+
+}
+
+h3{
+
+    color:#F8FAFC !important;
+
+    font-weight:600;
+
+}
+
+h4,h5,h6{
+
+    color:#F8FAFC !important;
+
+}
+
+
+/* ==========================================================
+   NORMAL TEXT
+========================================================== */
+
+.stMarkdown{
+
+    color:#E5E7EB !important;
+
+}
+
+.stCaption{
+
+    color:#CBD5E1 !important;
+
+}
+
+p{
+
+    color:#E5E7EB !important;
+
+}
+
+ul{
+
+    color:#E5E7EB !important;
+
+}
+
+li{
+
+    color:#E5E7EB !important;
+
+}
+
+
+/* ==========================================================
+   METRIC CARDS
+========================================================== */
+
+div[data-testid="metric-container"]{
+
+    background:#16213E;
+
+    border:1px solid #263859;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    box-shadow:0 0 15px rgba(0,229,255,.12);
+
+}
+
+div[data-testid="metric-container"]:hover{
+
+    border:1px solid #00E5FF;
+
+    transform:translateY(-3px);
+
+    transition:.25s;
+
+}
+
+/* Metric label */
+
+[data-testid="stMetricLabel"]{
+
+    color:#B8C5D6 !important;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+/* Metric value */
+
+[data-testid="stMetricValue"]{
+
+    color:#FFFFFF !important;
+
+    font-size:30px !important;
+
+    font-weight:700 !important;
+
+}
+
+
+/* ==========================================================
+   ALERTS
+========================================================== */
+
+div[data-testid="stAlert"]{
+
+    border-radius:14px;
+
+    color:white !important;
+
+}
+
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.stButton>button{
+
+    background:#0288D1;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    height:45px;
+
+}
+
+.stButton>button:hover{
+
+    background:#03A9F4;
+
+}
+
+
+/* ==========================================================
+   TABS
+========================================================== */
+
+button[data-baseweb="tab"]{
+
+    color:#FFFFFF !important;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+button[data-baseweb="tab"][aria-selected="true"]{
+
+    color:#00E5FF !important;
+
+}
+
+
+/* ==========================================================
+   DATAFRAME
+========================================================== */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:15px;
+
+}
+
+
+/* ==========================================================
+   PLOTLY
+========================================================== */
+
+.js-plotly-plot{
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+}
+
+
+/* ==========================================================
+   DIVIDER
+========================================================== */
+
+hr{
+
+    border:1px solid #26334D;
+
+}
+
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111827;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00BCD4;
+
+    border-radius:10px;
+
+}
+
+
+/* ==========================================================
+   HIDE STREAMLIT
+========================================================== */
+
+#MainMenu{
+
+    visibility:hidden;
+
+}
+
+header{
+
+    visibility:hidden;
+
+}
+
+footer{
+
+    visibility:hidden;
+
+}
+
+
+/* ==========================================================
+   INFO BOXES
+========================================================== */
+
+.stSuccess,
+.stInfo,
+.stWarning,
+.stError{
+
+    border-radius:14px;
+
+}
+
+
+/* ==========================================================
+   EXTRA FIXES FOR STREAMLIT
+========================================================== */
+
+.st-emotion-cache-10trblm,
+.st-emotion-cache-16txtl3,
+.st-emotion-cache-1y4p8pa,
+.st-emotion-cache-ue6h4q,
+.st-emotion-cache-q8sbsg{
+
+    color:#FFFFFF !important;
+
+}
